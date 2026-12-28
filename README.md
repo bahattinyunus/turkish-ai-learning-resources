@@ -1,3 +1,6 @@
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ﻿# 🎓 AI Courses & Resources
 
 ![AI Courses Banner](assets/images/ai_courses_banner.png)
